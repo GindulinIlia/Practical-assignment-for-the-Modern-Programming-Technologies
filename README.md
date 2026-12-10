@@ -36,3 +36,4 @@
 ```
 
 ## Скриншоты приложения
+!(img/main_1.png) | !(img/main_2.png) | !(img/main_3.png) | !(img/main_4.png) |
