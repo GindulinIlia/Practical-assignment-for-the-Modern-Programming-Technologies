@@ -36,4 +36,11 @@
 ```
 
 ## Скриншоты приложения
-!(img/main_1.png) | !(img/main_2.png) | !(img/main_3.png) | !(img/main_4.png) |
+## 📸 Скриншоты приложения
+
+<p align="center">
+  <img src="img/main_1.png" width="200" />
+  <img src="img/main_2.png" width="200" />
+  <img src="img/main_3.png" width="200" />
+  <img src="img/main_4.png" width="200" />
+</p>
